@@ -1,0 +1,45 @@
+# Local compiler output, IDEs and operating system files
+/build/
+/bin/
+/obj/
+.vs/
+.vscode/
+*.pdb
+*.exe
+!/release/FoleyRescue.exe
+*.suo
+*.user
+*.log
+*.tmp
+*.bak
+*.bin
+*.raw
+*.writing
+*.zip
+*.duck
+Thumbs.db
+.DS_Store
+.env
+.env.*
+
+# Prepared audio only. The game needs no web service or local recording.
+/audio/*
+!/audio/studio.pcm
+
+# Keep the tests and their input fixtures. Output is regenerated locally.
+/qa/pics/
+/qa/*.mp4
+/qa/cancel-*/
+/qa/media/*.mp4
+/qa/media/*.png
+/qa/*.exe
+/qa/unpack/
+/qa/clone/
+/qa/artifacts/
+
+# Only the finished player, two screenshots and the showreel go here.
+/release/*
+!/release/FoleyRescue.exe
+!/release/Showreel.mp4
+!/release/Play.png
+!/release/Title.png
